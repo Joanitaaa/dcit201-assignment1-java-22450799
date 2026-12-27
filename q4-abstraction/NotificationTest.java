@@ -9,6 +9,7 @@ public class NotificationTest {
         service.add(new EmailNotification("joanita@example.com", "Your registration is confirmed."));
         service.add(new PushNotification("tok_123456789", "You have a new update."));
         service.add(new SmsNotification("12345", "This recipient is invalid."));
+        service.add(new PushNotification("bad_token", "Invalid device token test."));
 
         double total = service.sendAll();
         System.out.printf("Total cost of valid notifications: GHS %.2f%n", total);
