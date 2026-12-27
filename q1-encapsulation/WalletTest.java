@@ -9,6 +9,8 @@ public class WalletTest {
         System.out.println("Wrong PIN withdrawal: " + joanita.withdraw(500, "0000"));
         System.out.println("Successful withdrawal: " + joanita.withdraw(500, "1234"));
         System.out.println("Transfer: " + joanita.transfer(friend, 1000, "1234"));
+        System.out.println("Transfer to same wallet: " + joanita.transfer(joanita, 100, "1234"));
+System.out.println("Transfer to null wallet: " + joanita.transfer(null, 100, "1234"));
         System.out.println("Withdrawal above balance: " + joanita.withdraw(99999, "1234"));
         joanita.deposit(4000);
         System.out.println("Daily limit exceeded: " + joanita.withdraw(4000, "1234"));
